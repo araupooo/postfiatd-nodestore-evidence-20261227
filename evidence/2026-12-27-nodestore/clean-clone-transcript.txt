@@ -1,0 +1,14 @@
+Clean-clone rerun, 2026-12-27
+$ git clone <pack> /tmp/nodestore-clone
+$ cd /tmp/nodestore-clone
+$ python3 evidence/2026-12-27-nodestore/harness/model.py > /tmp/clone.json 2> /tmp/clone.log
+harness_exit=0
+$ cmp /tmp/clone.json evidence/2026-12-27-nodestore/logs/harness.json
+JSON_BYTE_IDENTICAL
+$ cmp /tmp/clone.log evidence/2026-12-27-nodestore/logs/harness.log
+LOG_BYTE_IDENTICAL
+passed=58 total=58 digest=414e11240a48ccac149a47861d7f00aa05fc166e24abeb246e6a4dc6c8fd72bd
+synthetic model only; postfiatd was not executed
+Manifest verification (sha256sum -c MANIFEST.sha256, 7 entries) and the
+one-byte tamper check are run against the final committed tree and in CI;
+see ci-evidence.md.
