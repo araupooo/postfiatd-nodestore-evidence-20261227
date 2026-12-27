@@ -1,0 +1,242 @@
+{
+  "cases": [
+    {
+      "name": "varint-roundtrip-0",
+      "pass": true
+    },
+    {
+      "name": "varint-roundtrip-1",
+      "pass": true
+    },
+    {
+      "name": "varint-roundtrip-126",
+      "pass": true
+    },
+    {
+      "name": "varint-roundtrip-127",
+      "pass": true
+    },
+    {
+      "name": "varint-roundtrip-128",
+      "pass": true
+    },
+    {
+      "name": "varint-roundtrip-16129",
+      "pass": true
+    },
+    {
+      "name": "varint-roundtrip-16130",
+      "pass": true
+    },
+    {
+      "name": "varint-roundtrip-525",
+      "pass": true
+    },
+    {
+      "name": "varint-roundtrip-4294967295",
+      "pass": true
+    },
+    {
+      "name": "varint-base127-not-128",
+      "pass": true
+    },
+    {
+      "name": "varint-truncated",
+      "pass": true
+    },
+    {
+      "name": "varint-empty",
+      "pass": true
+    },
+    {
+      "name": "type-values",
+      "pass": true
+    },
+    {
+      "name": "key-bytes-32",
+      "pass": true
+    },
+    {
+      "name": "status-values",
+      "pass": true
+    },
+    {
+      "name": "batch-constants",
+      "pass": true
+    },
+    {
+      "name": "encoded-key-is-hash",
+      "pass": true
+    },
+    {
+      "name": "encoded-prefix-8-zero-type-at-8",
+      "pass": true
+    },
+    {
+      "name": "decoded-success-type-0",
+      "pass": true
+    },
+    {
+      "name": "decoded-success-type-1",
+      "pass": true
+    },
+    {
+      "name": "decoded-success-type-3",
+      "pass": true
+    },
+    {
+      "name": "decoded-success-type-4",
+      "pass": true
+    },
+    {
+      "name": "decoded-rejects-type-2",
+      "pass": true
+    },
+    {
+      "name": "decoded-rejects-8-bytes",
+      "pass": true
+    },
+    {
+      "name": "decoded-rejects-9-bytes-no-body",
+      "pass": true
+    },
+    {
+      "name": "decoded-data-bytes",
+      "pass": true
+    },
+    {
+      "name": "encoded-large-payload",
+      "pass": true
+    },
+    {
+      "name": "codec-type0-uncompressed",
+      "pass": true
+    },
+    {
+      "name": "codec-type1-framed",
+      "pass": true
+    },
+    {
+      "name": "codec-bad-type-4",
+      "pass": true
+    },
+    {
+      "name": "codec-empty-throws",
+      "pass": true
+    },
+    {
+      "name": "codec-inner-sparse-type2-mask",
+      "pass": true
+    },
+    {
+      "name": "codec-inner-sparse-roundtrip-525",
+      "pass": true
+    },
+    {
+      "name": "codec-inner-15-still-type2",
+      "pass": true
+    },
+    {
+      "name": "codec-inner-16-type3",
+      "pass": true
+    },
+    {
+      "name": "codec-inner-full-roundtrip",
+      "pass": true
+    },
+    {
+      "name": "codec-type2-mask0-throws",
+      "pass": true
+    },
+    {
+      "name": "codec-type2-short-throws",
+      "pass": true
+    },
+    {
+      "name": "codec-type2-long-throws",
+      "pass": true
+    },
+    {
+      "name": "codec-type3-wrong-size-throws",
+      "pass": true
+    },
+    {
+      "name": "db-store-fetch-hit",
+      "pass": true
+    },
+    {
+      "name": "db-cache-hit-no-backend",
+      "pass": true
+    },
+    {
+      "name": "db-miss-negative-cached",
+      "pass": true
+    },
+    {
+      "name": "db-negative-hit-no-backend",
+      "pass": true
+    },
+    {
+      "name": "db-store-replaces-negative",
+      "pass": true
+    },
+    {
+      "name": "db-notfound-status-no-negative",
+      "pass": true
+    },
+    {
+      "name": "db-corrupt-status-no-negative",
+      "pass": true
+    },
+    {
+      "name": "db-no-cache-fetches-backend",
+      "pass": true
+    },
+    {
+      "name": "db-fetch-batch-mixed",
+      "pass": true
+    },
+    {
+      "name": "rot-writable-first",
+      "pass": true
+    },
+    {
+      "name": "rot-archive-ordinary-no-copy",
+      "pass": true
+    },
+    {
+      "name": "rot-archive-duplicate-copies",
+      "pass": true
+    },
+    {
+      "name": "rot-inflight-ordinary-copies-forward",
+      "pass": true
+    },
+    {
+      "name": "rot-miss-both",
+      "pass": true
+    },
+    {
+      "name": "import-flush-256",
+      "pass": true
+    },
+    {
+      "name": "import-flush-remainder",
+      "pass": true
+    },
+    {
+      "name": "import-flush-empty",
+      "pass": true
+    },
+    {
+      "name": "import-flush-two-full",
+      "pass": true
+    }
+  ],
+  "digest": "414e11240a48ccac149a47861d7f00aa05fc166e24abeb246e6a4dc6c8fd72bd",
+  "executed_postfiatd": false,
+  "model": "nodestore-synthetic",
+  "overall_pass": true,
+  "passed": 58,
+  "total": 58
+}
